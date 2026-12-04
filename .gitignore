@@ -1,1 +1,32 @@
+# Microsoft Excel temporary & lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xlsb
+~$*.xls
+*.tmp
+*.bak
 
+# Microsoft Power BI temporary & local cache files
+~$*.pbix
+~$*.pbit
+*.pbix.tmp
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Python & Jupyter (if using prep scripts)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets & Environment Variables
+.env
+.env.*
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
